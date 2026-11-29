@@ -32,7 +32,7 @@ def make(cells, out):
         if ic == "book": book(d, cx, cy, 150, fg, 18)
         elif ic == "camera": camera(d, cx, cy, 140, fg, 18)
         else: icon(d, ic, cx, cy, 150, fg, w=18)
-        tf = f(FB, 96 if len(title) <= 7 else 84)
+        tf = f(FB, 96 if len(title) <= 7 else (84 if len(title) <= 8 else 76))
         d.text((cx, y0+560), title, font=tf, fill=fg, anchor="mm")
         d.text((cx, y0+690), sub, font=f(FR, 58), fill=fg, anchor="mm")
     im.save(out, quality=88)
@@ -48,3 +48,17 @@ A = base + [(GRAPE, "camera", "Instagram", "レッスンの様子"), (SKY, "lapt
 B = base + [(GRAPE, "calendar", "年間予定・お知らせ", "英検日程・イベント"), (SKY, "laptop", "オンライン ESHA", "毎週土曜19:15〜")]
 make(A, "richmenu_academy_A.jpg")
 make(B, "richmenu_academy_B.jpg")
+
+# 12/21から：クリスマス会のマスを教室のホームページに差し替え
+C = [(RED, "house", "教室のホームページ", "教室の様子・よくある質問")] + base[1:] + [(GRAPE, "camera", "Instagram", "レッスンの様子"), (SKY, "laptop", "オンライン ESHA", "毎週土曜19:15〜")]
+make(C, "richmenu_academy_C.jpg")
+# ESHA（12/21から。アメブロ行きの旧メニューの置きかえ）
+ESHA = [
+    (SKY, "calendar", "次のレッスン", "今週のテーマはこちら"),
+    (MINT, "book", "これまでのテーマ", "227回分のレッスン"),
+    (GREEN, "chat", "初回無料で体験", "お問い合わせもトークで"),
+    (YEL, "balloon", "参加のしかた", "毎週土曜19:15〜・Zoom"),
+    (GRAPE, "camera", "Instagram", "レッスンの様子"),
+    (RED, "hello", "Hello Song", "一緒に歌おう"),
+]
+make(ESHA, "richmenu_esha_A.jpg")
