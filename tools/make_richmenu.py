@@ -55,8 +55,8 @@ make(C, "richmenu_academy_C.jpg")
 # ESHA（12/21から。アメブロ行きの旧メニューの置きかえ）
 ESHA = [
     (SKY, "calendar", "次のレッスン", "今週のテーマはこちら"),
-    (MINT, "book", "これまでのテーマ", "227回分のレッスン"),
-    (GREEN, "chat", "初回無料で体験", "お問い合わせもトークで"),
+    (MINT, "chat", "お問い合わせ", "トークで送ってね"),
+    (GREEN, "star", "初回無料で体験", "まずは1回、無料で"),
     (YEL, "balloon", "参加のしかた", "毎週土曜19:15〜・Zoom"),
     (GRAPE, "camera", "Instagram", "レッスンの様子"),
     (RED, "hello", "Hello Song", "一緒に歌おう"),
