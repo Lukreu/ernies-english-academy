@@ -54,10 +54,10 @@ C = [(RED, "house", "教室のホームページ", "教室の様子・よくあ�
 make(C, "richmenu_academy_C.jpg")
 # ESHA（12/21から。アメブロ行きの旧メニューの置きかえ）
 ESHA = [
-    (SKY, "calendar", "次のレッスン", "今週のテーマはこちら"),
-    (MINT, "chat", "お問い合わせ", "トークで送ってね"),
     (GREEN, "star", "初回無料で体験", "まずは1回、無料で"),
     (YEL, "balloon", "参加のしかた", "毎週土曜19:15〜・Zoom"),
+    (MINT, "chat", "お問い合わせ", "トークで送ってね"),
+    (SKY, "calendar", "次のレッスン", "今週のテーマはこちら"),
     (GRAPE, "camera", "Instagram", "レッスンの様子"),
     (RED, "hello", "Hello Song", "一緒に歌おう"),
 ]
