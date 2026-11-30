@@ -18,9 +18,9 @@ for i,c in enumerate(cols):
 for (x,y,r,c) in [(330,420,140,YEL),(2250,1000,170,MINT),(2300,380,90,SKY),(260,1080,110,GRAPE)]:
     d.ellipse([x-r,y-r,x+r,y+r],fill=c)
 cx,cy=W//2,H//2
-d.text((cx,cy-95),"Ernie's English Academy",font=f(FB,110),fill=INK,anchor="mm")
-d.text((cx,cy+40),"英語が苦手でも、先生が大好きになる。",font=f(FB,68),fill=RED,anchor="mm")
-d.text((cx,cy+150),"柏の葉の教室 ／ 毎週土曜 19:15〜 オンラインESHA（Zoom）",font=f(FR,46),fill=INK,anchor="mm")
+d.text((cx,cy-80),"Ernie's English Academy",font=f(FB,88),fill=INK,anchor="mm")
+d.text((cx,cy+30),"英語が苦手でも、先生が大好きになる。",font=f(FB,56),fill=RED,anchor="mm")
+d.text((cx,cy+120),"柏の葉の教室 ／ 毎週土曜 19:15〜 オンラインESHA（Zoom）",font=f(FR,38),fill=INK,anchor="mm")
 b.save("youtube/banner.jpg",quality=90)
 # 確認用：スマホ表示範囲の切り出し
 b.crop(((W-1546)//2,(H-423)//2,(W+1546)//2,(H+423)//2)).save("/tmp/banner_mobile.jpg")
