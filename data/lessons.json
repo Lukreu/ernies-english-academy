@@ -1687,6 +1687,34 @@
    "off": true,
    "reason": "冬休み",
    "canva": "images/canva/2027-01-02.jpg"
+  },
+  {
+   "date": "2027-01-09",
+   "theme": "2027 New Year Wishes",
+   "desc": "2027年どんなことをがんばる？ 英語で教えてね！",
+   "tag": "季節・行事",
+   "canva": "images/canva/2027-01-09.jpg"
+  },
+  {
+   "date": "2027-01-16",
+   "theme": "Yummy Apple Pie",
+   "desc": "アップルパイ、大好き！ どうやって作るのかな？やってみよう！",
+   "tag": "ゲーム・あそび",
+   "canva": "images/canva/2027-01-16.jpg"
+  },
+  {
+   "date": "2027-01-23",
+   "theme": "Opposites Rhyme",
+   "desc": "反対ことば、いくつ言えるかな？ リズムにのって言ってみよう！",
+   "tag": "ことば・文法",
+   "canva": "images/canva/2027-01-23.jpg"
+  },
+  {
+   "date": "2027-01-30",
+   "theme": "Ice Melting Race",
+   "desc": "どのこおりが早くとけるかな？ こおりのとけるレースをするよ！",
+   "tag": "実験",
+   "canva": "images/canva/2027-01-30.jpg"
   }
  ]
 }
